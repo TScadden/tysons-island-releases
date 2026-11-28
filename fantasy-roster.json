@@ -1,5 +1,5 @@
 {
- "generatedAt": 1795867202123,
+ "generatedAt": 1795895925245,
  "teamName": "Zamboni Zealots",
  "leagueName": "Mighty Mammoth",
  "leagueId": 2050155930,
@@ -37,14 +37,6 @@
    "out": false
   },
   {
-   "espnId": 3042109,
-   "name": "Juuse Saros",
-   "teamId": "27",
-   "pos": "G",
-   "starter": true,
-   "out": false
-  },
-  {
    "espnId": 3899952,
    "name": "Kyle Connor",
    "teamId": "28",
@@ -53,8 +45,8 @@
    "out": false
   },
   {
-   "espnId": 3026526,
-   "name": "Laurent Brossoit",
+   "espnId": 4588165,
+   "name": "Lukas Dostal",
    "teamId": "25",
    "pos": "G",
    "starter": true,
@@ -65,6 +57,14 @@
    "name": "Sam Reinhart",
    "teamId": "26",
    "pos": "RW",
+   "starter": true,
+   "out": false
+  },
+  {
+   "espnId": 5622,
+   "name": "Scott Wedgewood",
+   "teamId": "17",
+   "pos": "G",
    "starter": true,
    "out": false
   },
@@ -133,18 +133,18 @@
    "out": false
   },
   {
-   "espnId": 4874899,
-   "name": "Logan Stankoven",
-   "teamId": "7",
-   "pos": "C",
+   "espnId": 3042109,
+   "name": "Juuse Saros",
+   "teamId": "27",
+   "pos": "G",
    "starter": false,
    "out": false
   },
   {
-   "espnId": 4588165,
-   "name": "Lukas Dostal",
-   "teamId": "25",
-   "pos": "G",
+   "espnId": 4874899,
+   "name": "Logan Stankoven",
+   "teamId": "7",
+   "pos": "C",
    "starter": false,
    "out": false
   },
@@ -159,7 +159,7 @@
  ],
  "standings": [
   {
-   "name": "LAKE EFFECT LEGENDS",
+   "name": "LAKE EFFECTLEGENDS",
    "points": 1085.4
   },
   {
@@ -167,7 +167,7 @@
    "points": 1032.9
   },
   {
-   "name": "MacKinnon it Happen",
+   "name": "MacKinnon itHappen",
    "points": 998.7
   },
   {
@@ -179,11 +179,11 @@
    "points": 849.1
   },
   {
-   "name": "Gunner's Girl",
+   "name": "Gunner'sGirl",
    "points": 815.4
   },
   {
-   "name": "Whitney's wild ride ",
+   "name": "Whitney's wild ride",
    "points": 800.2
   },
   {
@@ -191,7 +191,7 @@
    "points": 748.9
   },
   {
-   "name": "Zamboni Drivers",
+   "name": "ZamboniDrivers",
    "points": 729.7
   },
   {
@@ -199,11 +199,11 @@
    "points": 692.6
   },
   {
-   "name": "Tuff-Stuff Adam ",
+   "name": "Tuff-Stuff Adam",
    "points": 664.5
   },
   {
-   "name": "Eliza just wants to have fun",
+   "name": "Eliza just wants to havefun",
    "points": 631.3
   },
   {
